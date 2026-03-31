@@ -2,6 +2,8 @@
 
 An image gallery viewer for [pi](https://github.com/badlogic/pi-mono) — browse all images from the current conversation in your terminal.
 
+![Gallery](./gallery.png)
+
 ## Installation
 
 ```bash
