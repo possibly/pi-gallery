@@ -1,16 +1,18 @@
 # pi-gallery
 
-A [pi](https://github.com/badlogic/pi-mono) extension that lets you browse images from the current conversation.
+An image gallery viewer for [pi](https://github.com/badlogic/pi-mono) — browse all images from the current conversation in your terminal.
 
 ## Installation
 
-Copy `.pi/extensions/gallery.ts` to your global pi extensions directory:
-
 ```bash
-cp .pi/extensions/gallery.ts ~/.pi/agent/extensions/gallery.ts
+pi install git:github.com/possibly/pi-gallery
 ```
 
-Then reload pi with `/reload`.
+Or try without installing:
+
+```bash
+pi -e git:github.com/possibly/pi-gallery
+```
 
 ## Usage
 
@@ -28,8 +30,14 @@ Opens an image viewer showing all images the agent has read (or you have attache
 | `→` / `l` | Next image |
 | `esc` | Close |
 
-## Terminal support
+## Terminal Support
 
-- **Kitty / Ghostty / WezTerm** — Kitty graphics protocol
-- **iTerm2** — iTerm2 inline image protocol
-- **Other** — text fallback
+| Terminal | Protocol |
+|----------|----------|
+| Kitty / Ghostty / WezTerm | Kitty graphics protocol |
+| iTerm2 | iTerm2 inline image protocol |
+| Other | Text fallback |
+
+## License
+
+MIT
